@@ -1,0 +1,7 @@
+crewai
+python-dotenv
+requests
+pydantic
+sqlalchemy
+markdown
+google-generativeai
