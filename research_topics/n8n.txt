@@ -1,0 +1,11 @@
+n8n
+
+Research focus areas:
+- n8n workflow automation platform updates and releases
+- Self-hosted vs cloud n8n deployment strategies
+- n8n AI agent nodes and LLM integrations
+- Building research and content pipelines with n8n
+- n8n community nodes ecosystem
+- n8n vs Zapier vs Make.com comparisons
+- Webhook triggers and scheduling for autonomous workflows
+- n8n + CrewAI / LangChain integration patterns

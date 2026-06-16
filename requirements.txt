@@ -5,3 +5,6 @@ pydantic
 sqlalchemy
 markdown
 google-generativeai
+exa-py
+fastapi
+uvicorn[standard]

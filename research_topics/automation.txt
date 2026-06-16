@@ -1,0 +1,11 @@
+Automation
+
+Research focus areas:
+- AI-powered workflow automation platforms
+- RPA (Robotic Process Automation) + AI convergence
+- Business process automation with LLMs
+- No-code / low-code AI automation tools
+- Zapier AI, Make.com AI, n8n AI nodes
+- Automation for content creation, research, and reporting
+- Voice automation and conversational AI pipelines
+- ROI metrics and case studies for automation adoption

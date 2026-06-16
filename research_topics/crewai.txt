@@ -1,0 +1,11 @@
+CrewAI
+
+Research focus areas:
+- CrewAI framework updates and new features
+- CrewAI Flows vs Crews architecture
+- CrewAI Enterprise and cloud offerings
+- Building production multi-agent pipelines with CrewAI
+- CrewAI tool ecosystem (built-in tools and custom tools)
+- CrewAI memory and knowledge management
+- CrewAI + Ollama local LLM integration
+- Real-world use cases and community projects

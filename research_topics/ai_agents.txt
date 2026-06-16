@@ -1,0 +1,11 @@
+AI Agents
+
+Research focus areas:
+- Autonomous agent frameworks (CrewAI, AutoGen, LangGraph, OpenAgents)
+- Multi-agent collaboration patterns
+- Agent memory systems (short-term, long-term, episodic)
+- Tool use and function calling in agents
+- Agent evaluation benchmarks
+- Real-world agent deployments and case studies
+- Agentic loops: ReAct, Plan-and-Execute, Reflexion
+- Safety and alignment in autonomous agents

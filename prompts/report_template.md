@@ -12,9 +12,15 @@
 
 ---
 
-## Analysis
+## Industry Trends
 
-{ANALYSIS}
+{INDUSTRY_TRENDS}
+
+---
+
+## Tool Analysis
+
+{TOOL_ANALYSIS}
 
 ---
 
@@ -39,3 +45,9 @@
 ## Sources
 
 {SOURCES}
+
+---
+
+## Confidence Level
+
+{CONFIDENCE_LEVEL}

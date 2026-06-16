@@ -1,0 +1,11 @@
+LLMs (Large Language Models)
+
+Research focus areas:
+- Latest open-source model releases (Qwen, Llama, Mistral, Gemma)
+- LLM benchmarks and performance comparisons
+- Fine-tuning techniques (LoRA, QLoRA, RLHF)
+- Quantization and local inference optimization
+- Multimodal LLMs (vision, audio, code)
+- Context window advancements and long-context models
+- LLM routing and model selection strategies
+- Running LLMs locally with Ollama

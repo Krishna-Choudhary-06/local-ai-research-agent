@@ -1,0 +1,11 @@
+RAG (Retrieval-Augmented Generation)
+
+Research focus areas:
+- RAG architecture patterns (naive, advanced, modular)
+- Vector databases comparison (Chroma, Qdrant, Weaviate, Pinecone)
+- Hybrid search (dense + sparse retrieval)
+- Reranking strategies for RAG pipelines
+- Agentic RAG and self-querying retrievers
+- RAG evaluation frameworks (RAGAS, TruLens)
+- Graph RAG and knowledge graph integration
+- Local RAG with Ollama and open-source embeddings
